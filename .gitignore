@@ -70,4 +70,4 @@ uploads/
 .qoder
 .qwen
 .sixth
-gitignore
+! .gitignore
