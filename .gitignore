@@ -58,6 +58,12 @@ frontend/.parcel-cache/
 # yarn.lock
 # pnpm-lock.yaml
 
+# Vercel and local build files
+.vercel/
+.turbo/
+codex_dashboard_refine.ps1
+.agent.md
+
 # Uploads and generated files
 uploads/
 *.生成的
